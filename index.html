@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uttam Kumar's personal developer portfolio">
+  <title>Uttam Kumar | Web Developer</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef3ff;--muted:#a9b5cc;--accent:#65d6c4;--line:#26334d}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;background:#0b1020eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.95rem}
+    .navlinks a:hover{color:var(--accent)}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.08;margin:16px 0}
+    h1 span{color:var(--accent)}
+    .intro{max-width:620px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--accent)}
+    .primary{background:var(--accent);color:#07121b}.secondary{color:var(--accent)}
+    .profile{background:linear-gradient(145deg,#1b2b49,#111a2d);border:1px solid var(--line);border-radius:26px;padding:30px;text-align:center;box-shadow:0 25px 70px #0005}
+    .avatar{width:145px;height:145px;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;background:linear-gradient(135deg,var(--accent),#5576e8);color:#07121b;font-size:3rem;font-weight:900}
+    .profile p{color:var(--muted)}
+    section{padding:68px 0}
+    .section-title{font-size:2rem;margin-bottom:12px}
+    .section-sub{color:var(--muted);margin-bottom:28px}
+    .about{max-width:800px;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:16px}
+    .card h3{margin-bottom:8px}.card p{color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:10px}
+    .tag{background:#18253c;border:1px solid var(--line);padding:8px 13px;border-radius:999px;color:#d8e5f7}
+    .project{min-height:180px;display:flex;flex-direction:column;justify-content:space-between}
+    .project a{color:var(--accent);font-weight:700;margin-top:16px}
+    .contact-box{background:linear-gradient(120deg,#14243b,#10182a);border:1px solid var(--line);padding:30px;border-radius:18px}
+    .contact-box p{color:var(--muted);margin:8px 0 18px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 55px}.profile{max-width:380px}.cards{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.82rem}.brand{font-size:.9rem}}
+    @media(max-width:430px){nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">UTTAM<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">B.Tech CSE Student · Aspiring Web Developer</p>
+        <h1>Hi, I'm <span>Uttam Kumar.</span></h1>
+        <p class="intro">I’m a Computer Science student at Galgotias University, interested in building clean, responsive and user-friendly web experiences. I enjoy learning by creating practical projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <aside class="profile">
+        <div class="avatar" aria-label="Uttam initials">UK</div>
+        <h2>Uttam Kumar</h2>
+        <p>Computer Science & Engineering</p>
+        <p>Galgotias University</p>
+      </aside>
+    </section>
+
+    <section id="about">
+      <p class="eyebrow">A little about me</p>
+      <h2 class="section-title">About Me</h2>
+      <p class="about">I am pursuing B.Tech in Computer Science and Engineering at Galgotias University. I’m developing my skills in front-end development and learning how to turn ideas into accessible, responsive websites. I value consistency, problem-solving and continuous improvement.</p>
+    </section>
+
+    <section id="skills">
+      <p class="eyebrow">What I work with</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-sub">Technologies and concepts I’m learning and practising.</p>
+      <div class="tags">
+        <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive Design</span>
+        <span class="tag">Flexbox</span><span class="tag">CSS Grid</span><span class="tag">JavaScript Basics</span>
+        <span class="tag">Git & GitHub (Learning)</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A few projects I’m building as I grow my development skills.</p>
+      <div class="cards">
+        <article class="card project">
+          <div><h3>Personal Portfolio</h3><p>A responsive landing page introducing my background, skills and contact details.</p></div>
+          <a href="#home">View this page ↑</a>
+        </article>
+        <article class="card project">
+          <div><h3>Responsive Layout Practice</h3><p>Practice layouts using CSS Flexbox, Grid and mobile-first design principles.</p></div>
+          <span class="tag">In progress</span>
+        </article>
+        <article class="card project">
+          <div><h3>JavaScript Mini Projects</h3><p>Small interactive exercises to practise DOM manipulation and core JavaScript.</p></div>
+          <span class="tag">Coming soon</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="eyebrow">Let's connect</p>
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-box">
+        <h3>Have a project or opportunity in mind?</h3>
+        <p>I'd be happy to connect about learning, collaboration and web development opportunities.</p>
+        <a class="btn primary" href="mailto:uttamlatiyan40@gmail.com">Email me</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Uttam Kumar · Built with HTML & CSS</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
