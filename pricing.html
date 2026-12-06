@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Plans</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.toggle {
+    margin-bottom: 40px;
+}
+
+.toggle button {
+    padding: 12px 22px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    margin: 5px;
+    background: #334155;
+    color: white;
+}
+
+.toggle button.active {
+    background: #6366f1;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: #1e293b;
+    padding: 35px 25px;
+    border-radius: 18px;
+    width: 300px;
+    transition: 0.3s;
+    border: 1px solid #334155;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #818cf8;
+    box-shadow: 0 12px 30px #0005;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 36px;
+    color: #818cf8;
+    margin: 20px 0;
+}
+
+.price span {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+li {
+    margin: 15px 0;
+    color: #cbd5e1;
+}
+
+.card button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #6366f1;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #4f46e5;
+}
+
+@media(max-width: 650px) {
+    h1 {
+        font-size: 30px;
+    }
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Choose Your Plan</h1>
+<p class="subtitle">Simple pricing for everyone</p>
+
+<div class="toggle">
+    <button id="monthly" class="active" onclick="changePlan('monthly')">Monthly</button>
+    <button id="yearly" onclick="changePlan('yearly')">Yearly</button>
+</div>
+
+<div class="cards">
+
+<div class="card">
+    <h2>Basic</h2>
+    <div class="price" id="price1">$9<span>/month</span></div>
+    <ul>
+        <li>✔ 5 Projects</li>
+        <li>✔ Basic Support</li>
+        <li>✔ 5 GB Storage</li>
+    </ul>
+    <button>Get Started</button>
+</div>
+
+<div class="card">
+    <h2>Pro</h2>
+    <div class="price" id="price2">$19<span>/month</span></div>
+    <ul>
+        <li>✔ 20 Projects</li>
+        <li>✔ Priority Support</li>
+        <li>✔ 50 GB Storage</li>
+    </ul>
+    <button>Get Started</button>
+</div>
+
+<div class="card">
+    <h2>Premium</h2>
+    <div class="price" id="price3">$29<span>/month</span></div>
+    <ul>
+        <li>✔ Unlimited Projects</li>
+        <li>✔ 24/7 Support</li>
+        <li>✔ 100 GB Storage</li>
+    </ul>
+    <button>Get Started</button>
+</div>
+
+</div>
+
+<script>
+function changePlan(plan) {
+    const prices = plan === 'monthly'
+        ? [9, 19, 29]
+        : [90, 190, 290];
+
+    document.getElementById('price1').innerHTML =
+        '$' + prices[0] + '<span>/' + (plan === 'monthly' ? 'month' : 'year') + '</span>';
+
+    document.getElementById('price2').innerHTML =
+        '$' + prices[1] + '<span>/' + (plan === 'monthly' ? 'month' : 'year') + '</span>';
+
+    document.getElementById('price3').innerHTML =
+        '$' + prices[2] + '<span>/' + (plan === 'monthly' ? 'month' : 'year') + '</span>';
+
+    document.getElementById('monthly').classList.toggle('active', plan === 'monthly');
+    document.getElementById('yearly').classList.toggle('active', plan === 'yearly');
+}
+</script>
+
+</body>
+</html>
